@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
+import HoldingHero from './components/HoldingHero';
 import { ShieldCheck, BarChart3, Smartphone, ArrowRight, Zap, Layout, Globe, Mail } from 'lucide-react';
 
 // --- COMPONENTES DE ANIMACIÓN (ESTILO STARTUPLAB) ---
@@ -52,46 +53,8 @@ export default function RecikloPro() {
         </div>
       </nav>
 
-      {/* HERO SECTION */}
-      <section className="relative h-screen flex flex-col items-center justify-center overflow-hidden">
-        <video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover opacity-20 grayscale">
-          <source src="/trazabilidad.mp4" type="video/mp4" />
-        </video>
-        
-        <div className="relative z-10 text-center px-6">
-          <FadeIn y={40}>
-            <span className="text-[10px] font-black tracking-[0.5em] text-[#D400FF] uppercase mb-4 block">Deep Tech & Circular Economy</span>
-            <h1 className="text-6xl md:text-9xl font-black tracking-tighter leading-[0.9] mb-8">
-              TECNOLOGÍA QUE <br />
-              <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#D400FF] via-[#00F2FF] to-white">CIERRA CICLOS.</span>
-            </h1>
-          </FadeIn>
-
-          <FadeIn delay={0.4}>
-            <p className="text-gray-500 max-w-xl mx-auto text-sm md:text-base font-light leading-relaxed mb-10">
-              Transformando la industria REP mediante ingeniería de datos y trazabilidad avanzada. 
-              Liderado por <span className="text-white italic font-medium">Marcela Sánchez Leiva</span> y <span className="text-white font-medium">Claudio Núñez Tapia</span>.
-            </p>
-          </FadeIn>
-
-          <FadeIn delay={0.6} y={10}>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <button className="px-8 py-4 bg-white text-black text-[10px] font-black tracking-widest uppercase hover:bg-[#D400FF] hover:text-white transition-all duration-500">
-                Iniciar Consultoría
-              </button>
-              <button className="px-8 py-4 border border-white/10 text-[10px] font-black tracking-widest uppercase hover:bg-white/5 transition-all">
-                Ver Plataforma
-              </button>
-            </div>
-          </FadeIn>
-        </div>
-
-        <motion.div 
-          animate={{ y: [0, 10, 0] }} 
-          transition={{ repeat: Infinity, duration: 2 }}
-          className="absolute bottom-10 left-1/2 -translate-x-1/2 w-px h-12 bg-gradient-to-b from-white to-transparent opacity-20"
-        />
-      </section>
+      {/* HERO: Holding Coopera Pro × Rciklo (motion graphic de 15 s) */}
+      <HoldingHero />
 
       {/* SECCIÓN BENTO GRID - AQUÍ ESTÁ EL CAMBIO */}
       <section id="soluciones" className="py-32 max-w-7xl mx-auto px-6">
@@ -141,7 +104,7 @@ export default function RecikloPro() {
 
       {/* SECCIÓN TRAZABILIDAD */}
       <section id="rep" className="py-32 border-y border-white/5 bg-[#050505]">
-        <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-20 items-center">
+        <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20 items-center">
           <FadeIn y={0} delay={0.2}>
             <div className="space-y-8">
               <span className="text-[#00F2FF] font-black text-[10px] tracking-[0.5em] uppercase">Compliance & Tech</span>
@@ -158,8 +121,8 @@ export default function RecikloPro() {
           </FadeIn>
           
           <FadeIn y={40} delay={0.4}>
-            <div className="aspect-square bg-white text-black p-16 flex flex-col justify-center items-center text-center">
-              <div className="text-[12rem] font-black leading-none mb-4 tracking-tighter">99<span className="text-[#D400FF]">.</span></div>
+            <div className="aspect-square bg-white text-black p-8 sm:p-16 flex flex-col justify-center items-center text-center">
+              <div className="text-[8rem] sm:text-[12rem] font-black leading-none mb-4 tracking-tighter">99<span className="text-[#D400FF]">.</span></div>
               <p className="font-black text-[10px] tracking-[0.5em] uppercase italic">Data Accuracy Certified</p>
             </div>
           </FadeIn>
@@ -170,7 +133,7 @@ export default function RecikloPro() {
       <footer className="py-20 text-center border-t border-white/5">
         <FadeIn delay={0.2}>
           <div className="text-xl font-black mb-10 tracking-widest uppercase">RCIKLO</div>
-          <div className="flex justify-center gap-12 text-[10px] font-bold text-gray-500 uppercase tracking-widest mb-10">
+          <div className="flex flex-col sm:flex-row justify-center gap-4 sm:gap-12 px-6 text-[10px] font-bold text-gray-500 uppercase tracking-widest mb-10">
             <span>Engineering: Claudio Núñez Tapia</span>
             <span>Vision: Marcela Sánchez Leiva</span>
           </div>

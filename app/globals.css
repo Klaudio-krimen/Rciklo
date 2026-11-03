@@ -21,3 +21,8 @@ body {
   backdrop-filter: blur(15px);
   border: 1px solid rgba(255, 255, 255, 0.1);
 }
+/* HERO del Holding: usa las fuentes cargadas con next/font (layout.tsx). */
+html .hh {
+  --hh-display: var(--font-hh-display), 'Arial Narrow', sans-serif;
+  --hh-texto: var(--font-hh-texto), system-ui, sans-serif;
+}
