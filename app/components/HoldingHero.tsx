@@ -55,7 +55,7 @@ export default function HoldingHero() {
         <p className="hh-eyebrow" data-hh="fade" data-in="0">Holding de economía circular · Chile</p>
         <h1 id="hh-titulo" className="hh-lockup" data-hh="fade" data-in="9.0">
           <span className="hh-nombre">Coopera <span className="hh-cp-pro">Pro</span></span>{" "}
-          <span className="hh-nombre"><span className="hh-x">×</span>{" "}
+          <span className="hh-nombre"><span className="hh-x">/</span>{" "}
           <span className="hh-rk-r">R</span><span className="hh-rk">ciklo</span></span>
         </h1>
         <span className="hh-linea" aria-hidden="true" data-hh="wipe" data-in="9.55" />
