@@ -1,4 +1,15 @@
 node_modules
 .next
 .env
+.env.*
 *.log
+
+# Builds y caché
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+out/
+
+# Sistema y editor
+.DS_Store
+.vscode/
