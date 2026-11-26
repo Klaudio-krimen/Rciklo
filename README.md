@@ -29,7 +29,7 @@ app/
 public/
 ├── holding/holding-hero.js
 └── trazabilidad.mp4      # Video demo de trazabilidad
-tailwind.config.ts        # Colores de marca (magenta / cian) y animaciones
+tailwind.config.mjs       # Colores de marca (magenta / cian) y animaciones
 ```
 
 ## Correr en local

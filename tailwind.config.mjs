@@ -1,6 +1,6 @@
-import type { Config } from "tailwindcss";
+/** @type {import("tailwindcss").Config} */
 
-const config: Config = {
+const config = {
   // Turbopack escanea estas rutas para inyectar los colores magenta y cian
   content: [
     "./app/**/*.{js,ts,jsx,tsx,mdx}",

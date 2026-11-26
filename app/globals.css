@@ -1,5 +1,5 @@
 @import "tailwindcss"; /* <--- ESTO ES VITAL EN TAILWIND v4 */
-@config "../tailwind.config.ts";
+@config "../tailwind.config.mjs";
 
 @tailwind base;
 @tailwind components;
